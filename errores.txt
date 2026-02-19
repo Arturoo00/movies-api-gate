@@ -1,0 +1,7 @@
+si falla la contraseña editar la contraseña del .env y poner en git bash:
+
+DB_PASS=your_actual_password
+
+Si no funciona, poner el siguiente comando y poner exactamente la contraseña del .env
+
+psql -U postgres -c "ALTER USER postgres PASSWORD 'postgres';"
